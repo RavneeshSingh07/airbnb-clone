@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #FF385C;
+}
+
+body {
+  @apply font-brand text-dark antialiased bg-white;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+textarea {
+    @apply border border-gray-300 w-full py-3 px-4 rounded-xl my-2 block transition-all focus:border-black focus:ring-0 outline-none placeholder:text-gray-400;
+}
+
+button {
+    @apply py-3 px-6 rounded-xl font-semibold transition-all active:scale-95;
+}
+
+button.primary {
+    @apply bg-primary text-white hover:bg-primary-dark shadow-md;
+}
+
+.card-hover {
+    @apply transition-transform duration-300 hover:-translate-y-1;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: white;
+}
+::-webkit-scrollbar-thumb {
+  background: #dbdbdb;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c1c1c1;
+}
